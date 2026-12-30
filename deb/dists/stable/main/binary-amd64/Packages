@@ -1,0 +1,108 @@
+Package: syncshell-gui
+Architecture: amd64
+Version: 0.2.1
+Priority: optional
+Section: net
+Maintainer: IlyaZar <36898027+ilyaZar@users.noreply.github.com>
+Installed-Size: 13048
+Depends: libwebkitgtk-6.0-4
+Recommends: syncthing
+Filename: pool/syncshell-gui_0.2.1_linux_amd64.deb
+Size: 5410298
+MD5sum: 47f962a98ecfc880bedd8c07c14afedc
+SHA1: 65914cabcb046afbfac3024074876c1ed7107e27
+SHA256: d84895d9f1df36baa1d71f3fd65e461abb033be749783d56b9f1ae0686e62e0a
+SHA512: 8a73b2c806f85faa77df43d12bc8fbde43b36e1576e5faca947fabd1eda4bfca1ab9b626d8439b3b2d799a6985106d55fd20eef19de188579bbe25ea3a93028f
+Homepage: https://github.com/syncshell/syncshell-gui
+Description: Small desktop app for Syncthing
+ Shows folders, devices, files and their sync state, and handles requests and
+ conflicts.
+
+Package: syncshell-gui
+Architecture: amd64
+Version: 0.2.2
+Priority: optional
+Section: net
+Maintainer: IlyaZar <36898027+ilyaZar@users.noreply.github.com>
+Installed-Size: 13068
+Depends: libwebkitgtk-6.0-4
+Recommends: syncthing
+Filename: pool/syncshell-gui_0.2.2_linux_amd64.deb
+Size: 5419256
+MD5sum: 4be2cc4e1e259ee51fc5333a6416a6bb
+SHA1: ae959402806910e281e7f011b277915eb42dbd82
+SHA256: a2516bb11cc154cf0c569249d9644e0065c7d5b169b5c44ae52f63600738bf55
+SHA512: 4b08f2480e7fc0a83d852bdf3033ea853c3b37fffd1ce7461e36421847c2d04127d7e5af62f5eb9e04f003f033c724caff52a0e038000612c837d0adb29310b8
+Homepage: https://github.com/syncshell/syncshell-gui
+Description: Small desktop app for Syncthing
+ Shows folders, devices, files and their sync state, and handles requests and
+ conflicts.
+
+Package: syncshell-gui
+Architecture: amd64
+Version: 0.2.3
+Priority: optional
+Section: net
+Maintainer: IlyaZar <36898027+ilyaZar@users.noreply.github.com>
+Installed-Size: 13076
+Depends: libwebkitgtk-6.0-4
+Recommends: syncthing
+Filename: pool/syncshell-gui_0.2.3_linux_amd64.deb
+Size: 5423234
+MD5sum: 99eacfdf964e72c08c637428dcfab23c
+SHA1: 9db5688dee89742a0c0110ba27165d1d1abbce1e
+SHA256: b56f955d9b94c395e756b69954de088400c18b4ca143eab8d536a44c1acd704d
+SHA512: 2fc844f79a36dd20db9305c839adfbd907d40553e08258c6ea04b11e4c948275661738efaed8c02f5f8eb8222050d51e867b8ad867ea78b7d50cb43bde88ed08
+Homepage: https://github.com/syncshell/syncshell-gui
+Description: Small desktop app for Syncthing
+ Shows folders, devices, files and their sync state, and handles requests and
+ conflicts.
+
+Package: syncshell-tui
+Architecture: amd64
+Version: 0.1.4
+Priority: optional
+Maintainer: IlyaZar <36898027+ilyaZar@users.noreply.github.com>
+Installed-Size: 13203
+Recommends: syncthing
+Filename: pool/syncshell-tui_0.1.4_linux_amd64.deb
+Size: 4559468
+MD5sum: e9404d1854f573daaeb62fad28e5bd82
+SHA1: 62200918d8beabf3b56a3966faae175830fca727
+SHA256: 9fddd1b1ba0d15e850d89dde3c5fc371f8778dda26631ef13bb3be066f76ef75
+SHA512: a69c3370c5036e11a324b440f0410ebd45e168ccad13eff6114048ed07666789b82d86065436c20b682f9327bde6c748d0762be8fd0bea9f04159e8cc03312e2
+Homepage: https://github.com/syncshell/syncshell-tui
+Description: Keyboard-first terminal interface for Syncthing
+
+Package: syncshell-tui
+Architecture: amd64
+Version: 0.1.5
+Priority: optional
+Maintainer: IlyaZar <36898027+ilyaZar@users.noreply.github.com>
+Installed-Size: 13223
+Recommends: syncthing
+Filename: pool/syncshell-tui_0.1.5_linux_amd64.deb
+Size: 4559274
+MD5sum: 5cebe321bf638a5f379a09409b7cdc10
+SHA1: de599d2119f2623a5194f3e3e8ed3e591d71ffde
+SHA256: c45a3769ba1155bacebca2ba85f243e5069b19684ff5e4008a02958fd100fd77
+SHA512: 59cfcd1aaa80f63071dd715050fdcdd15791edae2598f1b5af7b24abfdc333543fea488e2e3e94c7991c2faf3ddd4974079a63d6790fa0105cd9ef0dd9f4d067
+Homepage: https://github.com/syncshell/syncshell-tui
+Description: Keyboard-first terminal interface for Syncthing
+
+Package: syncshell-tui
+Architecture: amd64
+Version: 0.1.6
+Priority: optional
+Maintainer: IlyaZar <36898027+ilyaZar@users.noreply.github.com>
+Installed-Size: 13449
+Recommends: syncthing
+Filename: pool/syncshell-tui_0.1.6_linux_amd64.deb
+Size: 4636892
+MD5sum: 1ffb2fe4f75bb436a43473fce3f18b2a
+SHA1: f6c6458e4fc9d4e52eae6fa61688b3f4c416e04a
+SHA256: 08a1e52a7460a149455be687fd25fea4d89bf4843c523abae9b68828ea83f6e9
+SHA512: a5764c1b4f6bdaed7a3782ec620186986546d85eb85cc1a68866534b6697adb589900c7636e61f2b58a76db3e6222ac826495286e828bfc9bf4ae2c83c08cf9f
+Homepage: https://github.com/syncshell/syncshell-tui
+Description: Keyboard-first terminal interface for Syncthing
+

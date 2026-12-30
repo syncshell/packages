@@ -1,0 +1,48 @@
+Package: syncshell-tui
+Architecture: armhf
+Version: 0.1.4
+Priority: optional
+Maintainer: IlyaZar <36898027+ilyaZar@users.noreply.github.com>
+Installed-Size: 13979
+Recommends: syncthing
+Filename: pool/syncshell-tui_0.1.4_linux_armhf.deb
+Size: 4457160
+MD5sum: ca0b0ad36305358dfde3349c19226abf
+SHA1: 70385fff59d0467676ec2a2d072bcfe96ef3d541
+SHA256: a32a2bb56dcd78a6562b33bba07da9180abcba76e4b711eeeb53d59ff7382a40
+SHA512: b70f9de80305c8ed54d312eee750ea731d1c93c3574ccf748442ce3b85b6a1268cb71e813eb56d05520dae8d6ce165014ca48b04804c2eaaba41cb27126575a5
+Homepage: https://github.com/syncshell/syncshell-tui
+Description: Keyboard-first terminal interface for Syncthing
+
+Package: syncshell-tui
+Architecture: armhf
+Version: 0.1.5
+Priority: optional
+Maintainer: IlyaZar <36898027+ilyaZar@users.noreply.github.com>
+Installed-Size: 13979
+Recommends: syncthing
+Filename: pool/syncshell-tui_0.1.5_linux_armhf.deb
+Size: 4457288
+MD5sum: 463450fc1a91b4e8a1f188c223a84838
+SHA1: 0281e257d351eab5b8ac91b1f3d1b788dbe3cacf
+SHA256: 44b96c3b129588891e2b593f318b2a89b69d3b957eecf89fe65a18a1faf89b34
+SHA512: 632bb6cc58cbc171da8a876bb2db446647d61d782db5380aaae91bbe44bc4d327feeaeae7cbcdd4dd12899fe777d894891691dcafd3dcc7790647f2adfeceba9
+Homepage: https://github.com/syncshell/syncshell-tui
+Description: Keyboard-first terminal interface for Syncthing
+
+Package: syncshell-tui
+Architecture: armhf
+Version: 0.1.6
+Priority: optional
+Maintainer: IlyaZar <36898027+ilyaZar@users.noreply.github.com>
+Installed-Size: 14237
+Recommends: syncthing
+Filename: pool/syncshell-tui_0.1.6_linux_armhf.deb
+Size: 4526952
+MD5sum: dbb540b3503a9b899a028ebedfd89140
+SHA1: 4120ddd1c757f0bed8324728b76b654ce2b02620
+SHA256: 9f886a50af2b6284062a439b0c92b57650e14423e4e7a0ea9798bbf62106591d
+SHA512: 0ede58eab0bd01e0388a3ae16ef30f5466377b4f0b62cb339efd8aaa79fdad1e45826d071174221b3f35d827d4433c2eca4d387d19284d70a8134002de1ab372
+Homepage: https://github.com/syncshell/syncshell-tui
+Description: Keyboard-first terminal interface for Syncthing
+
